@@ -1,0 +1,13 @@
+Donor_Name,Food_Type,Quantity_kg,Hours_Until_Expiry,Distance_km,Status
+Ulavacharu Jubilee Hills,Rice,28,5,3,Rescued
+Sarvi Restaurant Banjara Hills,Biryani,42,4,2,Rescued
+Vacs Bakery Secunderabad,Bread,14,12,6,Rescued
+Grand Hotel Abids,Curry,24,3,4,Rescued
+Aazebo Madhapur,Biryani,55,2,9,Missed
+Santosh Dhaba Abids,Rice,18,6,5,Rescued
+Ohri's Banjara Hills,Produce,26,20,2,Rescued
+Ohri's Banjara Hills,Biryani,6,6,2,Rescued
+Grand Hotel Abids,Rice,11,6,4,Rescued
+Grand Hotel Abids,Curry,9,4,4,Rescued
+Ulavacharu Jubilee Hills,Curry,7,4,10,Missed
+Ulavacharu Jubilee Hills,Curry,7,4,6,Rescued
